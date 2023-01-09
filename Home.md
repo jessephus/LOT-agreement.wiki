@@ -1,3 +1,3 @@
 Welcome to the LOT-agreement wiki!
 
-[Link](not.spam)
+[Link](is.spam) :trollface: 
